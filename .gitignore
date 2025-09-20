@@ -1,0 +1,63 @@
+# WordPress Core Files (if storing WordPress core)
+/wordpress/
+wp-config.php
+wp-config-local.php
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Docker volumes and data
+/mysql-data/
+/wp-uploads/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Node modules (if using build tools)
+node_modules/
+npm-debug.log*
+
+# Deployment artifacts
+.deployignore
+
+# Security sensitive files
+wp-config-production.php
+database-backups/
+ssl-certificates/
+
+# Claude AI specific
+.claude/cache/
